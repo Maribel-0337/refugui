@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UI Kit | Refugui Comunitario</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="contenedor">
+
+        <h1>Design System - Refugui Comunitario</h1>
+
+        <p>
+            Biblioteca de componentes visuales reutilizables
+            para el sistema de gestión de rescates animales.
+        </p>
+
+        <div class="grupo-botones">
+
+            <button type="button" class="btn btn-primario">
+                Botón primario
+            </button>
+
+            <button type="button" class="btn btn-secundario">
+                Botón secundario
+            </button>
+
+            <button type="button" class="btn btn-peligro">
+                Botón de peligro
+            </button>
+
+            <button type="button" class="btn btn-primario" disabled>
+                Botón deshabilitado
+            </button>
+
+        </div>
+        <!-- COMPONENTES UI: FORMULARIOS -->
+
+        <section class="seccion">
+
+            <h2>Componentes UI: Formularios</h2>
+
+            <p>
+                Ejemplos de campos de texto y listas desplegables
+                utilizados en Refugui Comunitario.
+            </p>
+
+            <form class="formulario-demo" action="#" method="get">
+
+                <div class="campo-formulario">
+
+                    <label for="nombre-animal">
+                        Nombre del animal:
+                    </label>
+
+                    <input type="text" id="nombre-animal" name="nombre-animal"
+                        placeholder="Ingrese el nombre del animal" required>
+
+                </div>
+
+
+                <div class="campo-formulario">
+
+                    <label for="categoria-animal">
+                        Categoría del animal:
+                    </label>
+
+                    <select id="categoria-animal" name="categoria-animal" required>
+
+                        <option value="">
+                            Seleccione una categoría
+                        </option>
+
+                        <option value="perro">Perro</option>
+
+                        <option value="gato">Gato</option>
+
+                        <option value="fauna-silvestre">
+                            Fauna silvestre
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="campo-formulario">
+
+                    <label for="zona-hallazgo">
+                        Zona del hallazgo:
+                    </label>
+
+                    <input type="text" id="zona-hallazgo" name="zona-hallazgo" placeholder="Ingrese la ubicación"
+                        required>
+
+                </div>
+
+
+                <div class="grupo-botones">
+
+                    <button type="submit" class="btn btn-primario">
+                        Registrar información
+                    </button>
+
+                    <button type="reset" class="btn btn-secundario">
+                        Limpiar campos
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+        <!-- COMPONENTES UI: TARJETAS -->
+
+        <section class="seccion">
+
+            <h2>Componentes UI: Tarjetas</h2>
+
+            <p>
+                Ejemplos de tarjetas para mostrar informacion
+                de animales registrados en Refugui Comunitario.
+            </p>
+
+            <div class="contenedor-tarjetas">
+
+                <!-- Tarjeta 1 -->
+
+                <article class="tarjeta">
+
+                    <h3>Caso RF-301: Perro en zona comercial</h3>
+
+                    <p>
+                        <strong>Categoria:</strong> Perro
+                    </p>
+
+                    <p>
+                        <strong>Urgencia:</strong>
+                        <span class="badge badge-alta">Alta</span>
+                    </p>
+
+                    <p>
+                        <strong>Zona:</strong> Mercado municipal
+                    </p>
+
+                    <p>
+                        <strong>Estado:</strong> Equipo asignado
+                    </p>
+
+                </article>
+
+
+                <!-- Tarjeta 2 -->
+
+                <article class="tarjeta">
+
+                    <h3>Caso RF-302: Gato bajo un vehiculo</h3>
+
+                    <p>
+                        <strong>Categoria:</strong> Gato
+                    </p>
+
+                    <p>
+                        <strong>Urgencia:</strong>
+                        <span class="badge badge-media">Media</span>
+                    </p>
+
+                    <p>
+                        <strong>Zona:</strong> Barrio Los Almendros
+                    </p>
+
+                    <p>
+                        <strong>Estado:</strong> En verificacion
+                    </p>
+
+                </article>
+
+
+                <!-- Tarjeta 3 -->
+
+                <article class="tarjeta">
+
+                    <h3>Caso RF-303: Ave con dificultad para volar</h3>
+
+                    <p>
+                        <strong>Categoria:</strong> Fauna silvestre
+                    </p>
+
+                    <p>
+                        <strong>Urgencia:</strong>
+                        <span class="badge badge-media">Media</span>
+                    </p>
+
+                    <p>
+                        <strong>Zona:</strong> Parque comunitario
+                    </p>
+
+                    <p>
+                        <strong>Estado:</strong> Animal trasladado
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+        <!-- COMPONENTES UI: ALERTAS -->
+
+        <section class="seccion">
+
+            <h2>Componentes UI: Alertas (Badges)</h2>
+
+            <p>
+                Etiquetas visuales para identificar los niveles
+                de urgencia de los casos de rescate animal.
+            </p>
+
+            <div>
+
+                <span class="badge badge-alta">
+                    Prioridad alta
+                </span>
+
+                <span class="badge badge-media">
+                    Prioridad media
+                </span>
+
+                <span class="badge badge-baja">
+                    Prioridad baja
+                </span>
+
+            </div>
+
+        </section>
+    </main>
+
+</body>
+
+</html>
